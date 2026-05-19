@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450158183138",
+    "project_id": "oceanxplain-dada3",
+    "storage_bucket": "oceanxplain-dada3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450158183138:android:50f82c42d975667d7d54bb",
+        "android_client_info": {
+          "package_name": "com.example.figma_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe4bZbVpSTEskY57ycq2D6SN2ptbCOB_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
